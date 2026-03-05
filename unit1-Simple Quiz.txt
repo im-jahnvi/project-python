@@ -1,0 +1,81 @@
+score = 0
+
+print("Welcome to Python Quiz Challenge")
+print("")
+
+print("1. Who developed Python?")
+print("1. James Gosling")
+print("2. Guido van Rossum")
+print("3. Bjarne Stroustrup")
+print("4. Dennis Ritchie")
+
+answer = int(input("Enter the option (1/2/3/4): "))
+if answer == 2:
+    print("Correct answer")
+    score += 1
+else:
+    print("Wrong answer, correct answer is: Guido van Rossum")
+
+print("")
+
+print("2. Which data type is immutable?")
+print("1. List")
+print("2. Dictionary")
+print("3. Tuple")
+print("4. Set")
+
+answer = int(input("Enter the option (1/2/3/4): "))
+if answer == 3:
+    print("Correct answer")
+    score += 1
+else:
+    print("Wrong answer, correct answer is: Tuple")
+
+print("")
+
+print("3. Which function is used to take input from the user in Python?")
+print("1. input()")
+print("2. scan()")
+print("3. read()")
+print("4. write()")
+
+answer = int(input("Enter the option (1/2/3/4): "))
+if answer == 1:
+    print("Correct answer")
+    score += 1
+else:
+    print("Wrong answer, correct answer is: input()")
+
+print("")
+
+print("4. Which statement is used to stop a loop?")
+print("1. stop")
+print("2. exit")
+print("3. break")
+print("4. continue")
+
+answer = int(input("Enter the option (1/2/3/4): "))
+if answer == 3:
+    print("Correct answer")
+    score += 1
+else:
+    print("Wrong answer, correct answer is: break")
+
+print("")
+
+print("5. What does len() function do?")
+print("1. Counts variables")
+print("2. Deletes data")
+print("3. Finds data type")
+print("4. Counts characters/items")
+
+answer = int(input("Enter the option (1/2/3/4): "))
+if answer == 4:
+    print("Correct answer")
+    score += 1
+else:
+    print("Wrong answer, correct answer is: Counts characters/items")
+
+print("")
+print("Quiz Completed!")
+print("Your Score:", score, "/ 5")
